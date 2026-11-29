@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*heDiscoveredCoding*](https://www.reddit.com/r/ProgrammerHumor/comments/1y7dg1q/hediscoveredcoding/)
+[*inheritanceInCobol*](https://www.reddit.com/r/ProgrammerHumor/comments/1y7q0tq/inheritanceincobol/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/gzapu4hvaa4i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/g9w6fbzoqd4i1.png)
