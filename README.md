@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*inheritanceInCobol*](https://www.reddit.com/r/ProgrammerHumor/comments/1y7q0tq/inheritanceincobol/)
+[*everySingleAiThreadOnHackerNews*](https://www.reddit.com/r/ProgrammerHumor/comments/1y93h1w/everysingleaithreadonhackernews/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/g9w6fbzoqd4i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/6zldbbi3tp4i1.png)
