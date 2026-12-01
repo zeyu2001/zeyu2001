@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*everySingleAiThreadOnHackerNews*](https://www.reddit.com/r/ProgrammerHumor/comments/1y93h1w/everysingleaithreadonhackernews/)
+[*gitRestoreWorkLifeBalance*](https://www.reddit.com/r/ProgrammerHumor/comments/1y9pe5y/gitrestoreworklifebalance/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/6zldbbi3tp4i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/q1ikmmd7ju4i1.png)
