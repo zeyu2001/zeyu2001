@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*cantDeployDueToUbuntuMirrorOutageButAtLeastGithubIsUp*](https://www.reddit.com/r/ProgrammerHumor/comments/1ya5w39/cantdeployduetoubuntumirroroutagebutatleastgithubi/)
+[*isMyProgrammingTuffQuestionMark*](https://www.reddit.com/r/ProgrammerHumor/comments/1yavqkc/ismyprogrammingtuffquestionmark/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/xkf8oalwsy4i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/eu76loe9n45i1.png)
