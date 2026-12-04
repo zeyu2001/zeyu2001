@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*softwareVulnerabilities*](https://www.reddit.com/r/ProgrammerHumor/comments/1ybpg3k/softwarevulnerabilities/)
+[*readTheDocumentation*](https://www.reddit.com/r/ProgrammerHumor/comments/1yc0k0c/readthedocumentation/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/uzgrc2ck8b5i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/zdh847aqud5i1.png)
