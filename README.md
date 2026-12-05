@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*postQuantumReadiness*](https://www.reddit.com/r/ProgrammerHumor/comments/1ycxtkh/postquantumreadiness/)
+[*explainUdpToMe*](https://www.reddit.com/r/ProgrammerHumor/comments/1ydghdb/explainudptome/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/obxigqhikl5i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/5ye92pcmgq5i1.png)
