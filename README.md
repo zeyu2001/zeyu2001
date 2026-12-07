@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*iLoveMyProgrammingYesMan*](https://www.reddit.com/r/ProgrammerHumor/comments/1ydssta/ilovemyprogrammingyesman/)
+[*whenTheySayAImayTakeOverTheWorldTheyMeanItWillTakeOverTheirUselessAsses*](https://www.reddit.com/r/ProgrammerHumor/comments/1yequg8/whentheysayaimaytakeovertheworldtheymeanitwilltake/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/czp4244m7t5i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/j064v0n5m16i1.png)
