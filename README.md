@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*areWeReallySafe*](https://www.reddit.com/r/ProgrammerHumor/comments/1yevkhf/arewereallysafe/)
+[*beepBoopPolymorphism*](https://www.reddit.com/r/ProgrammerHumor/comments/1yf84ix/beepbooppolymorphism/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/3bc0561hu26i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/8yqflvfh366i1.png)
