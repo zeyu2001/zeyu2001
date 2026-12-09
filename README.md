@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*beepBoopPolymorphism*](https://www.reddit.com/r/ProgrammerHumor/comments/1yf84ix/beepbooppolymorphism/)
+[*restaurantBillAndSQLInjection*](https://www.reddit.com/r/ProgrammerHumor/comments/1yg32tr/restaurantbillandsqlinjection/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/8yqflvfh366i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/qaoy1g5dfd6i1.png)
