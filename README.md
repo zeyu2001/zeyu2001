@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*restaurantBillAndSQLInjection*](https://www.reddit.com/r/ProgrammerHumor/comments/1yg32tr/restaurantbillandsqlinjection/)
+[*iCantCodeAnymore*](https://www.reddit.com/r/ProgrammerHumor/comments/1ygpt58/icantcodeanymore/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/qaoy1g5dfd6i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/sou6oa7yaj6i1.png)
