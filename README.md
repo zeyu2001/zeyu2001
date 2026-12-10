@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*iCantCodeAnymore*](https://www.reddit.com/r/ProgrammerHumor/comments/1ygpt58/icantcodeanymore/)
+[*asyncJavascript*](https://www.reddit.com/r/ProgrammerHumor/comments/1yhgu63/asyncjavascript/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/sou6oa7yaj6i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/bptgt9gxzp6i1.png)
