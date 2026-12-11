@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*asyncJavascript*](https://www.reddit.com/r/ProgrammerHumor/comments/1yhgu63/asyncjavascript/)
+[*ifAPathIsBrokenLetItFail*](https://www.reddit.com/r/ProgrammerHumor/comments/1yhhrgx/ifapathisbrokenletitfail/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/bptgt9gxzp6i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/lq3l1tnn7q6i1.png)
