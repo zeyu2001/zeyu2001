@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*ifAPathIsBrokenLetItFail*](https://www.reddit.com/r/ProgrammerHumor/comments/1yhhrgx/ifapathisbrokenletitfail/)
+[*approveAllCommands*](https://www.reddit.com/r/ProgrammerHumor/comments/1yijo0l/approveallcommands/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/lq3l1tnn7q6i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/rm0vvlshbz6i1.png)
