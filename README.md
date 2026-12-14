@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*bugFree*](https://www.reddit.com/r/ProgrammerHumor/comments/1yj6b47/bugfree/)
+[*rewriteInRustBro*](https://www.reddit.com/r/ProgrammerHumor/comments/1yjo087/rewriteinrustbro/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/uw9xq5fxc57i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/xan4uatsq97i1.png)
