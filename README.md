@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*rewriteInRustBro*](https://www.reddit.com/r/ProgrammerHumor/comments/1yjo087/rewriteinrustbro/)
+[*shouldOptimizeNotHordMkay*](https://www.reddit.com/r/ProgrammerHumor/comments/1yki9zl/shouldoptimizenothordmkay/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/xan4uatsq97i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/lugwduqonh7i1.png)
