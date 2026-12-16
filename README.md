@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*learningAboutLambdas*](https://www.reddit.com/r/ProgrammerHumor/comments/1yl62z0/learningaboutlambdas/)
+[*forNow*](https://www.reddit.com/r/ProgrammerHumor/comments/1ylnsrn/fornow/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/4icot35j4n7i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/4jz9qr5wpr7i1.png)
