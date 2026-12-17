@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*programmerProfilePicTierList*](https://www.reddit.com/r/ProgrammerHumor/comments/1ymhmre/programmerprofilepictierlist/)
+[*aFact*](https://www.reddit.com/r/ProgrammerHumor/comments/1yncr04/afact/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/8fdjxbvoyy7i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/dqjrqxmti68i1.png)
