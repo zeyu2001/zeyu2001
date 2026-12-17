@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*distributedCommittment*](https://www.reddit.com/r/ProgrammerHumor/comments/1ym5h7x/distributedcommittment/)
+[*programmerProfilePicTierList*](https://www.reddit.com/r/ProgrammerHumor/comments/1ymhmre/programmerprofilepictierlist/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/20gpnm5j3w7i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/8fdjxbvoyy7i1.png)
