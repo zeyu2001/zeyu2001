@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*aFact*](https://www.reddit.com/r/ProgrammerHumor/comments/1yncr04/afact/)
+[*horsesWithWheels*](https://www.reddit.com/r/ProgrammerHumor/comments/1ynhh8y/horseswithwheels/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/dqjrqxmti68i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/79xfy630l78i1.png)
