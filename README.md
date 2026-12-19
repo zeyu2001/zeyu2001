@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*horsesWithWheels*](https://www.reddit.com/r/ProgrammerHumor/comments/1ynhh8y/horseswithwheels/)
+[*clapYourClawsForClaude*](https://www.reddit.com/r/ProgrammerHumor/comments/1yo13rc/clapyourclawsforclaude/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/79xfy630l78i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/1nbti5e6rc8i1.png)
