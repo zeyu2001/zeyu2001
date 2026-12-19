@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*clapYourClawsForClaude*](https://www.reddit.com/r/ProgrammerHumor/comments/1yo13rc/clapyourclawsforclaude/)
+[*terminalEfficiency*](https://www.reddit.com/r/ProgrammerHumor/comments/1yonyzr/terminalefficiency/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/1nbti5e6rc8i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/y83unwd8si8i1.png)
