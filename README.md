@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*terminalEfficiency*](https://www.reddit.com/r/ProgrammerHumor/comments/1yonyzr/terminalefficiency/)
+[*letsSeePaulAllensPublicKey*](https://www.reddit.com/r/ProgrammerHumor/comments/1yos8b2/letsseepaulallenspublickey/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/y83unwd8si8i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/hd069mteoj8i1.png)
