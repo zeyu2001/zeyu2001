@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*butTheSummaryWasReassuring*](https://www.reddit.com/r/ProgrammerHumor/comments/1yp5ygo/butthesummarywasreassuring/)
+[*theWall*](https://www.reddit.com/r/ProgrammerHumor/comments/1ypbtgb/thewall/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/ag7o83rf4n8i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/vowcn40yyo8i1.png)
