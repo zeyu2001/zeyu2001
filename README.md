@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*theWall*](https://www.reddit.com/r/ProgrammerHumor/comments/1ypbtgb/thewall/)
+[*youDidWhat*](https://www.reddit.com/r/ProgrammerHumor/comments/1ypzar7/youdidwhat/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/vowcn40yyo8i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/3yvvtoj5qu8i1.png)
