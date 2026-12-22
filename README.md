@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*blueFlagMeetsRedFlag*](https://www.reddit.com/r/ProgrammerHumor/comments/1yq93lw/blueflagmeetsredflag/)
+[*noOneIsCodingByHands*](https://www.reddit.com/r/ProgrammerHumor/comments/1yqhscs/nooneiscodingbyhands/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/or9r807lhx8i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/zizbqdce8z8i1.png)
