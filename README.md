@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*noOneIsCodingByHands*](https://www.reddit.com/r/ProgrammerHumor/comments/1yqhscs/nooneiscodingbyhands/)
+[*longLiveTheKing*](https://www.reddit.com/r/ProgrammerHumor/comments/1yqunak/longlivetheking/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/zizbqdce8z8i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/aegigtseg29i1.png)
