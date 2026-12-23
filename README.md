@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*longLiveTheKing*](https://www.reddit.com/r/ProgrammerHumor/comments/1yqunak/longlivetheking/)
+[*tabs*](https://www.reddit.com/r/ProgrammerHumor/comments/1yrdukj/tabs/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/aegigtseg29i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/rqni96k6x69i1.png)
