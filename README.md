@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*timeToMigrateFromC*](https://www.reddit.com/r/ProgrammerHumor/comments/1yrw4yu/timetomigratefromc/)
+[*harnessEngineerThinksHeSpecial*](https://www.reddit.com/r/ProgrammerHumor/comments/1yspvuu/harnessengineerthinkshespecial/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/mdhlj5tsvb9i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/8k31wu8jdj9i1.png)
