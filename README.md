@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*harnessEngineerThinksHeSpecial*](https://www.reddit.com/r/ProgrammerHumor/comments/1yspvuu/harnessengineerthinkshespecial/)
+[*joinTheClub*](https://www.reddit.com/r/ProgrammerHumor/comments/1yt07pm/jointheclub/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/8k31wu8jdj9i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/4suiaxph0m9i1.png)
