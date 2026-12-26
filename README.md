@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*oReillyGotItsCompetetor*](https://www.reddit.com/r/ProgrammerHumor/comments/1yt7ifz/oreillygotitscompetetor/)
+[*claudeIsFixingIt*](https://www.reddit.com/r/ProgrammerHumor/comments/1ytb5h5/claudeisfixingit/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/drq49wvzfo9i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/q54bjpwump9i1.png)
