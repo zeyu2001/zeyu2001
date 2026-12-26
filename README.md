@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*holyChristianLicense*](https://www.reddit.com/r/ProgrammerHumor/comments/1ytj0wp/holychristianlicense/)
+[*doNotStudyCs*](https://www.reddit.com/r/ProgrammerHumor/comments/1yu6pin/donotstudycs/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/d2ikelkjkr9i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/q55r33gt3y9i1.png)
