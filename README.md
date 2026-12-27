@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*whatWasIMadeFor*](https://www.reddit.com/r/ProgrammerHumor/comments/1yueyh8/whatwasimadefor/)
+[*noCrumblesLeft*](https://www.reddit.com/r/ProgrammerHumor/comments/1yulzai/nocrumblesleft/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/mt210u6jzz9i1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/41rpyxcqv1ai1.png)
