@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*noCrumblesLeft*](https://www.reddit.com/r/ProgrammerHumor/comments/1yulzai/nocrumblesleft/)
+[*aBriefHistoryOfProgramming*](https://www.reddit.com/r/ProgrammerHumor/comments/1yuuofr/abriefhistoryofprogramming/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/41rpyxcqv1ai1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/6eus1mg6c4ai1.png)
