@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*modernAgeJobHunting*](https://www.reddit.com/r/ProgrammerHumor/comments/1yvphbz/modernagejobhunting/)
+[*zeroConflicts*](https://www.reddit.com/r/ProgrammerHumor/comments/1yvxln7/zeroconflicts/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/afhslmq8rbai1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/5fqa0qg0ddai1.png)
