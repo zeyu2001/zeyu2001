@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*zeroConflicts*](https://www.reddit.com/r/ProgrammerHumor/comments/1yvxln7/zeroconflicts/)
+[*googleHacked*](https://www.reddit.com/r/ProgrammerHumor/comments/1ywo0ko/googlehacked/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/5fqa0qg0ddai1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/6859pd2mpjai1.png)
