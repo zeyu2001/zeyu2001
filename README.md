@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*breachBench*](https://www.reddit.com/r/ProgrammerHumor/comments/1ywy0fb/breachbench/)
+[*automatingTinderWithSkyDive*](https://www.reddit.com/r/ProgrammerHumor/comments/1yxe896/automatingtinderwithskydive/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/6esdwba4ulai1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/idbk8j0g2qai1.png)
