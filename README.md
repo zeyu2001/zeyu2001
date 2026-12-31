@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*bestSoftwareDevelopmentPractices2027*](https://www.reddit.com/r/ProgrammerHumor/comments/1yxs90o/bestsoftwaredevelopmentpractices2027/)
+[*getReadyForTheFuture*](https://www.reddit.com/r/ProgrammerHumor/comments/1yy2i3w/getreadyforthefuture/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/72suxh6a0tai1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/ciq42k0qxvai1.png)
