@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*cavemanDevelopers*](https://www.reddit.com/r/ProgrammerHumor/comments/1yy9cez/cavemandevelopers/)
+[*getFullYear*](https://www.reddit.com/r/ProgrammerHumor/comments/1yz4afe/getfullyear/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/i4vex9wijxai1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/ja4g6i0en5bi1.png)
