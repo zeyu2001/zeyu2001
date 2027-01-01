@@ -25,6 +25,6 @@ Want to know more about me? [Check out my website.](https://www.zeyu2001.com/)
 
 The top voted meme for today is...
 
-[*getReadyForTheFuture*](https://www.reddit.com/r/ProgrammerHumor/comments/1yy2i3w/getreadyforthefuture/)
+[*cavemanDevelopers*](https://www.reddit.com/r/ProgrammerHumor/comments/1yy9cez/cavemandevelopers/)
 
-![ProgrammerHumour Meme of the Day](https://i.redd.it/ciq42k0qxvai1.png)
+![ProgrammerHumour Meme of the Day](https://i.redd.it/i4vex9wijxai1.png)
